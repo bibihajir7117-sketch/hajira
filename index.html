@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BI BI HAJIRA | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">BBH<span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="resume.pdf" download class="btn btn-outline btn-sm">
+          <i class="fas fa-download"></i> Resume
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="hero-inner">
+      <!-- Left: text -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Open to Internship Opportunities</span>
+        </div>
+        <h1 class="hero-name">
+          <span class="line-1">BI BI</span>
+          <span class="line-2 gradient-text">HAJIRA</span>
+        </h1>
+        <p class="hero-title">
+          <span class="typed-wrapper">
+            <span class="typed-static">Aspiring </span>
+            <span class="typed" id="typed"></span>
+          </span>
+        </p>
+        <p class="hero-desc">
+          Second-year CSE student passionate about programming, software development,
+          and problem-solving. Currently building real-world projects and exploring
+          new technologies every day.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Explore My Work
+          </a>
+          <a href="resume.pdf" download class="btn btn-outline">
+            <i class="fas fa-file-arrow-down"></i> Download Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/bibihajir7117-sketch" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:bibihajir7117@gmail.com" class="social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: photo -->
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring"></div>
+        <div class="hero-photo-ring ring-b"></div>
+        <div class="hero-photo-glow"></div>
+        <img
+          src="hajira.jpeg"
+          alt="Bi Bi Hajira"
+          class="hero-photo"
+          loading="eager"
+        />
+        <div class="hero-photo-badge">
+          <i class="fas fa-code"></i>
+          <span>CSE Student</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to Know Me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap">
+          <div class="about-avatar">
+            <div class="avatar-initials">BBH</div>
+            <div class="avatar-ring"></div>
+            <div class="avatar-ring ring-2"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2nd</span>
+              <span class="stat-label">Year CSE</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-intro">
+            Hi! I'm <strong>Bi Bi Hajira</strong>, a second-year Computer Science &
+            Engineering student at <strong>PES Institute of Technology and Management,
+            Shivamogga</strong>, affiliated with <strong>Visvesvaraya Technological University
+            (VTU)</strong>, Karnataka.
+          </p>
+          <p>
+            I'm building a strong foundation in programming and computer science through
+            academic coursework and hands-on projects. My interest lies in
+            <strong>software development</strong>, where I enjoy turning ideas into
+            working systems, debugging problems, and learning something new every day.
+          </p>
+          <p>
+            Outside of coding I enjoy collaborating on team projects, exploring how
+            hardware and software connect through Arduino experiments, and continuously
+            improving my problem-solving skills.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Shivamogga, Karnataka, India</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-birthday-cake"></i>
+              <span>7 November 2007</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-language"></i>
+              <span>English, Kannada, Hindi</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <span>bibihajir7117@gmail.com</span>
+            </div>
+          </div>
+          <div class="soft-skills">
+            <h4>Soft Skills</h4>
+            <div class="skill-tags">
+              <span class="tag">🤝 Teamwork</span>
+              <span class="tag">📚 Willingness to Learn</span>
+              <span class="tag">🔄 Adaptability</span>
+              <span class="tag">🧠 Problem-Solving</span>
+              <span class="tag">⏰ Time Management</span>
+              <span class="tag">💬 Collaboration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category-card">
+          <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+          <h3>Programming Languages</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="devicon-c-plain colored"></i> C</span>
+                <span class="skill-level">Academic</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fab fa-java"></i> Java</span>
+                <span class="skill-level">Fundamentals</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fab fa-python"></i> Python</span>
+                <span class="skill-level">Academic</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <div class="skill-cat-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>CS Fundamentals</h3>
+          <div class="skill-pills">
+            <span class="pill">OOP Concepts</span>
+            <span class="pill">Arrays</span>
+            <span class="pill">Loops</span>
+            <span class="pill">Conditional Statements</span>
+            <span class="pill">Exception Handling</span>
+            <span class="pill">Classes & Objects</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <div class="skill-cat-icon"><i class="fas fa-microchip"></i></div>
+          <h3>Hardware / Prototyping</h3>
+          <div class="skill-pills">
+            <span class="pill">Arduino</span>
+            <span class="pill">Moisture Sensor</span>
+            <span class="pill">Ultrasonic Sensor</span>
+            <span class="pill">Servo Motor</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <div class="skill-cat-icon"><i class="fas fa-lightbulb"></i></div>
+          <h3>Areas of Interest</h3>
+          <div class="skill-pills">
+            <span class="pill">Software Development</span>
+            <span class="pill">Application Development</span>
+            <span class="pill">Problem Solving</span>
+            <span class="pill">IoT Basics</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fas fa-trash-can-arrow-up project-icon"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/bibihajir7117-sketch/hajira" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-badge">Academic Team Project</div>
+          <h3 class="project-title">Smart Waste Management System</h3>
+          <p class="project-desc">
+            A hardware prototype for automatic wet-and-dry waste segregation.
+            Uses a moisture sensor to detect waste type and an ultrasonic sensor
+            to trigger a servo motor that directs waste into the correct bin section.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Arduino</span>
+            <span class="tech-tag">Moisture Sensor</span>
+            <span class="tech-tag">Ultrasonic Sensor</span>
+            <span class="tech-tag">Servo Motor</span>
+            <span class="tech-tag">C (Arduino)</span>
+          </div>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Automatic wet/dry detection</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Sensor-driven servo actuation</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Team collaboration & prototyping</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fas fa-square-parking project-icon"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/bibihajir7117-sketch/hajira" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-badge">Java Micro-Project</div>
+          <h3 class="project-title">Parking Lot Management System</h3>
+          <p class="project-desc">
+            A Java-based console application that manages vehicle parking information.
+            Demonstrates core OOP principles including classes, objects, arrays,
+            loops, conditional logic, and exception handling for robust input validation.
+          </p>
+          <div class="project-tech">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">OOP</span>
+            <span class="tech-tag">Arrays</span>
+            <span class="tech-tag">Exception Handling</span>
+            <span class="tech-tag">Console App</span>
+          </div>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>OOP design with classes & objects</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Robust exception handling</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Parking slot tracking logic</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section education-section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Academic Journey</span>
+        <h2 class="section-title">Education <span class="gradient-text">&amp; Academics</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div class="edu-title">
+                <h3>B.E. – Computer Science &amp; Engineering</h3>
+                <span class="edu-institute">PES Institute of Technology and Management, Shivamogga</span>
+              </div>
+            </div>
+            <div class="edu-meta">
+              <span class="edu-meta-item"><i class="fas fa-university"></i> Affiliated to VTU, Karnataka</span>
+              <span class="edu-meta-item"><i class="fas fa-calendar"></i> 2024 – Pursuing (2nd Year)</span>
+            </div>
+            <div class="edu-grades">
+              <div class="grade-chip">Sem 1 SGPA: <strong>7.2</strong></div>
+              <div class="grade-chip">Sem 2 SGPA: <strong>6.4</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="edu-icon"><i class="fas fa-school"></i></div>
+              <div class="edu-title">
+                <h3>Pre-University Course (PUC)</h3>
+                <span class="edu-institute">BGS Gurukula, Bhadravathi</span>
+              </div>
+            </div>
+            <div class="edu-meta">
+              <span class="edu-meta-item"><i class="fas fa-calendar"></i> Completed 2024</span>
+            </div>
+            <div class="edu-grades">
+              <div class="grade-chip">Score: <strong>84.33%</strong> (506 / 600)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="edu-icon"><i class="fas fa-book-open"></i></div>
+              <div class="edu-title">
+                <h3>SSLC (Class 10)</h3>
+                <span class="edu-institute">Jawaharlal Nehru English Medium High School, Bhadravathi</span>
+              </div>
+            </div>
+            <div class="edu-meta">
+              <span class="edu-meta-item"><i class="fas fa-calendar"></i> Completed 2022</span>
+            </div>
+            <div class="edu-grades">
+              <div class="grade-chip">Score: <strong>76.32%</strong> (477 / 625)</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section class="section certifications-section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-logo">
+            <i class="fas fa-award cert-icon"></i>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">Infosys Springboard</div>
+            <h3 class="cert-title">Java Programming Fundamentals</h3>
+            <div class="cert-meta">
+              <span class="cert-date"><i class="fas fa-calendar-check"></i> Completed 29 November 2026</span>
+            </div>
+            <div class="cert-skills">
+              <span class="cert-skill-tag">Java</span>
+              <span class="cert-skill-tag">OOP</span>
+              <span class="cert-skill-tag">Programming Basics</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-outline cert-btn" title="Add credential URL here">
+              <i class="fas fa-external-link-alt"></i> View Certificate
+            </a>
+          </div>
+        </div>
+
+        <!-- Placeholder for future certificates -->
+        <div class="cert-card cert-placeholder">
+          <div class="cert-logo">
+            <i class="fas fa-plus cert-icon-plus"></i>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">More Coming Soon</div>
+            <h3 class="cert-title">Future Certifications</h3>
+            <p class="cert-placeholder-text">Working towards more certifications in software development and computer science.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">
+          I'm open to internships, collaborations, and learning opportunities. Feel free to reach out!
+        </p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:bibihajir7117@gmail.com">bibihajir7117@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-linkedin-in"></i>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener">
+                linkedin.com/in/YOUR_LINKEDIN_USERNAME
+              </a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-github"></i>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/bibihajir7117-sketch" target="_blank" rel="noopener">
+                github.com/bibihajir7117-sketch
+              </a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <span>Shivamogga, Karnataka, India</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your opportunity or just say hi!" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note">* Connect your preferred form service (Formspree, EmailJS, etc.) to activate this form.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-logo">BBH<span class="dot">.</span></span>
+          <p>Built with ❤️ by Bi Bi Hajira</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/bibihajir7117-sketch" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:bibihajir7117@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Bi Bi Hajira · All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
